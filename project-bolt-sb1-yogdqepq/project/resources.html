@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Chirag Foundation Resource Library - Free educational materials, guides, and tools for financial literacy and entrepreneurship.">
+    <title>Resource Library | Chirag Foundation</title>
+
+    <link rel="icon" type="image/svg+xml" href="https://api.iconify.design/mdi:hand-heart.svg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./src/assets/css/style.css">
+</head>
+<body>
+    <a class="skip-link visually-hidden-focusable" href="#main-content">Skip to main content</a>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <div class="brand-logo"><i class="fas fa-hands-helping"></i></div>
+                <div class="brand-text">
+                    <span class="brand-name">Chirag</span>
+                    <span class="brand-tagline">For India Foundation</span>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="toggler-icon"><span></span><span></span><span></span></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">About Us</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="about.html">About Chirag</a></li>
+                            <li><a class="dropdown-item" href="mission.html">Mission & Vision</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Programs</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="programs.html">All Programs</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="financial-literacy.html">Financial Literacy</a></li>
+                            <li><a class="dropdown-item" href="entrepreneurship.html">Entrepreneurship</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="success-stories.html">Success Stories</a></li>
+                    <li class="nav-item"><a class="nav-link" href="events.html">Events</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" data-bs-toggle="dropdown">Resources</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item active" href="resources.html">Resource Library</a></li>
+                            <li><a class="dropdown-item" href="blog.html">Blog</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item">
+                        <a class="btn btn-donate" href="volunteer.html"><i class="fas fa-hand-holding-heart"></i> Volunteer</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-bg">
+            <img src="https://images.pexels.com/photos/3184339/pexels-photo-3184339.jpeg?auto=compress&cs=tinysrgb&w=1920" alt="Resource Library">
+        </div>
+        <div class="container">
+            <div class="page-header-content" data-aos="fade-up">
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                        <li class="breadcrumb-item active">Resource Library</li>
+                    </ol>
+                </nav>
+                <h1 class="page-title">Resource <span class="text-gradient">Library</span></h1>
+                <p class="page-subtitle">Free educational materials, guides, and tools to support your learning journey.</p>
+            </div>
+        </div>
+    </section>
+
+    <main id="main-content">
+        <!-- Search & Filter -->
+        <section class="resource-filter-section section-padding">
+            <div class="container">
+                <div class="filter-bar glass-card" data-aos="fade-up">
+                    <div class="row align-items-center">
+                        <div class="col-lg-4 mb-3 mb-lg-0">
+                            <div class="search-box">
+                                <i class="fas fa-search"></i>
+                                <input type="text" class="form-control" placeholder="Search resources..." id="resourceSearch">
+                            </div>
+                        </div>
+                        <div class="col-lg-8">
+                            <div class="filter-options">
+                                <button class="filter-btn active" data-filter="all">All</button>
+                                <button class="filter-btn" data-filter="financial">Financial Literacy</button>
+                                <button class="filter-btn" data-filter="entrepreneurship">Entrepreneurship</button>
+                                <button class="filter-btn" data-filter="career">Career</button>
+                                <button class="filter-btn" data-filter="digital">Digital Skills</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resources Grid -->
+        <section class="resources-section section-padding pt-0">
+            <div class="container">
+                <div class="resources-grid" id="resourcesGrid">
+                    <!-- Resource 1 -->
+                    <div class="resource-card" data-category="financial" data-aos="fade-up">
+                        <div class="resource-icon">
+                            <i class="fas fa-file-pdf"></i>
+                        </div>
+                        <div class="resource-content">
+                            <span class="resource-type">PDF Guide</span>
+                            <h4>Budgeting Basics for Beginners</h4>
+                            <p>A comprehensive guide to understanding income, expenses, and creating a simple budget that works.</p>
+                            <div class="resource-meta">
+                                <span><i class="fas fa-download"></i> 2,500+ downloads</span>
+                                <span><i class="fas fa-file"></i> 15 pages</span>
+                            </div>
+                            <div class="resource-languages">
+                                <span class="badge">English</span>
+                                <span class="badge">Hindi</span>
+                            </div>
+                        </div>
+                        <div class="resource-action">
+                            <a href="#" class="btn btn-primary-custom btn-sm">
+                                <i class="fas fa-download"></i> Download
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Resource 2 -->
+                    <div class="resource-card" data-category="entrepreneurship" data-aos="fade-up" data-aos-delay="100">
+                        <div class="resource-icon">
+                            <i class="fas fa-file-excel"></i>
+                        </div>
+                        <div class="resource-content">
+                            <span class="resource-type">Template</span>
+                            <h4>Business Plan Template</h4>
+                            <p>Ready-to-use business plan template with step-by-step instructions for young entrepreneurs.</p>
+                            <div class="resource-meta">
+                                <span><i class="fas fa-download"></i> 1,200+ downloads</span>
+                                <span><i class="fas fa-file"></i> Excel</span>
+                            </div>
+                            <div class="resource-languages">
+                                <span class="badge">English</span>
+                            </div>
+                        </div>
+                        <div class="resource-action">
+                            <a href="#" class="btn btn-primary-custom btn-sm">
+                                <i class="fas fa-download"></i> Download
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Resource 3 -->
+                    <div class="resource-card" data-category="digital" data-aos="fade-up" data-aos-delay="200">
+                        <div class="resource-icon">
+                            <i class="fas fa-video"></i>
+                        </div>
+                        <div class="resource-content">
+                            <span class="resource-type">Video</span>
+                            <h4>UPI & Mobile Banking Tutorial</h4>
+                            <p>Step-by-step video guide on setting up and using UPI for digital payments safely.</p>
+                            <div class="resource-meta">
+                                <span><i class="fas fa-eye"></i> 10,000+ views</span>
+                                <span><i class="fas fa-clock"></i> 15 min</span>
+                            </div>
+                            <div class="resource-languages">
+                                <span class="badge">Hindi</span>
+                            </div>
+                        </div>
+                        <div class="resource-action">
+                            <a href="#" class="btn btn-outline-custom btn-sm">
+                                <i class="fas fa-play"></i> Watch
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Resource 4 -->
+                    <div class="resource-card" data-category="career" data-aos="fade-up">
+                        <div class="resource-icon">
+                            <i class="fas fa-question-circle"></i>
+                        </div>
+                        <div class="resource-content">
+                            <span class="resource-type">Assessment</span>
+                            <h4>Career Aptitude Test</h4>
+                            <p>Free online aptitude test to help you discover careers that match your interests and skills.</p>
+                            <div class="resource-meta">
+                                <span><i class="fas fa-users"></i> 5,000+ taken</span>
+                                <span><i class="fas fa-clock"></i> 20 min</span>
+                            </div>
+                            <div class="resource-languages">
+                                <span class="badge">English</span>
+                                <span class="badge">Hindi</span>
+                            </div>
+                        </div>
+                        <div class="resource-action">
+                            <a href="#" class="btn btn-primary-custom btn-sm">
+                                <i class="fas fa-external-link-alt"></i> Take Test
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Resource 5 -->
+                    <div class="resource-card" data-category="financial" data-aos="fade-up" data-aos-delay="100">
+                        <div class="resource-icon">
+                            <i class="fas fa-file-pdf"></i>
+                        </div>
+                        <div class="resource-content">
+                            <span class="resource-type">PDF Guide</span>
+                            <h4>Saving & Investment Guide</h4>
+                            <p>Learn about different saving methods, fixed deposits, and mutual funds for beginners.</p>
+                            <div class="resource-meta">
+                                <span><i class="fas fa-download"></i> 3,000+ downloads</span>
+                                <span><i class="fas fa-file"></i> 20 pages</span>
+                            </div>
+                            <div class="resource-languages">
+                                <span class="badge">English</span>
+                                <span class="badge">Hindi</span>
+                            </div>
+                        </div>
+                        <div class="resource-action">
+                            <a href="#" class="btn btn-primary-custom btn-sm">
+                                <i class="fas fa-download"></i> Download
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Resource 6 -->
+                    <div class="resource-card" data-category="entrepreneurship" data-aos="fade-up" data-aos-delay="200">
+                        <div class="resource-icon">
+                            <i class="fas fa-video"></i>
+                        </div>
+                        <div class="resource-content">
+                            <span class="resource-type">Video Series</span>
+                            <h4>Starting Your Small Business</h4>
+                            <p>5-part video series covering ideation, registration, funding, and marketing for small businesses.</p>
+                            <div class="resource-meta">
+                                <span><i class="fas fa-eye"></i> 8,000+ views</span>
+                                <span><i class="fas fa-clock"></i> 2 hours total</span>
+                            </div>
+                            <div class="resource-languages">
+                                <span class="badge">Hindi</span>
+                            </div>
+                        </div>
+                        <div class="resource-action">
+                            <a href="#" class="btn btn-outline-custom btn-sm">
+                                <i class="fas fa-play"></i> Watch
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Resource 7 -->
+                    <div class="resource-card" data-category="digital" data-aos="fade-up">
+                        <div class="resource-icon">
+                            <i class="fas fa-file-pdf"></i>
+                        </div>
+                        <div class="resource-content">
+                            <span class="resource-type">PDF Guide</span>
+                            <h4>Internet Safety for Beginners</h4>
+                            <p>Essential guide to staying safe online - spotting scams, protecting data, and secure browsing.</p>
+                            <div class="resource-meta">
+                                <span><i class="fas fa-download"></i> 1,500+ downloads</span>
+                                <span><i class="fas fa-file"></i> 10 pages</span>
+                            </div>
+                            <div class="resource-languages">
+                                <span class="badge">English</span>
+                                <span class="badge">Hindi</span>
+                            </div>
+                        </div>
+                        <div class="resource-action">
+                            <a href="#" class="btn btn-primary-custom btn-sm">
+                                <i class="fas fa-download"></i> Download
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Resource 8 -->
+                    <div class="resource-card" data-category="career" data-aos="fade-up" data-aos-delay="100">
+                        <div class="resource-icon">
+                            <i class="fas fa-file-pdf"></i>
+                        </div>
+                        <div class="resource-content">
+                            <span class="resource-type">PDF Guide</span>
+                            <h4>Resume Writing Guide</h4>
+                            <p>Create an effective resume with our step-by-step guide and ready-to-use templates.</p>
+                            <div class="resource-meta">
+                                <span><i class="fas fa-download"></i> 4,000+ downloads</span>
+                                <span><i class="fas fa-file"></i> 12 pages</span>
+                            </div>
+                            <div class="resource-languages">
+                                <span class="badge">English</span>
+                            </div>
+                        </div>
+                        <div class="resource-action">
+                            <a href="#" class="btn btn-primary-custom btn-sm">
+                                <i class="fas fa-download"></i> Download
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Resource 9 -->
+                    <div class="resource-card" data-category="financial" data-aos="fade-up" data-aos-delay="200">
+                        <div class="resource-icon">
+                            <i class="fas fa-calculator"></i>
+                        </div>
+                        <div class="resource-content">
+                            <span class="resource-type">Calculator</span>
+                            <h4>Savings Goal Calculator</h4>
+                            <p>Interactive tool to plan your savings, set goals, and track progress towards financial targets.</p>
+                            <div class="resource-meta">
+                                <span><i class="fas fa-users"></i> 2,000+ users</span>
+                                <span><i class="fas fa-tools"></i> Free Tool</span>
+                            </div>
+                            <div class="resource-languages">
+                                <span class="badge">Online</span>
+                            </div>
+                        </div>
+                        <div class="resource-action">
+                            <a href="#" class="btn btn-primary-custom btn-sm">
+                                <i class="fas fa-external-link-alt"></i> Use Tool
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Load More -->
+                <div class="text-center mt-5" data-aos="fade-up">
+                    <button class="btn btn-outline-custom btn-lg" id="loadMoreResources">
+                        Load More Resources <i class="fas fa-chevron-down"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="gallery-section section-padding bg-light-pattern">
+            <div class="container">
+                <div class="section-header text-center" data-aos="fade-up">
+                    <span class="section-badge"><i class="fas fa-images"></i> Gallery</span>
+                    <h2 class="section-title">Our Work in <span class="text-gradient">Pictures</span></h2>
+                    <p class="section-description">Moments from our training programs, events, and community engagement activities.</p>
+                </div>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-aos="fade-up">
+                        <img src="https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Training session">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-expand"></i>
+                            <span>Training Session</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-aos="fade-up" data-aos-delay="100">
+                        <img src="https://images.pexels.com/photos/3184325/pexels-photo-3184325.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Workshop">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-expand"></i>
+                            <span>Workshop</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item large" data-aos="fade-up" data-aos-delay="200">
+                        <img src="https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Community event">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-expand"></i>
+                            <span>Community Event</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-aos="fade-up">
+                        <img src="https://images.pexels.com/photos/3184339/pexels-photo-3184339.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Career fair">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-expand"></i>
+                            <span>Career Fair</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-aos="fade-up" data-aos-delay="100">
+                        <img src="https://images.pexels.com/photos/1181519/pexels-photo-1181519.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Success story">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-expand"></i>
+                            <span>Beneficiary</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-aos="fade-up" data-aos-delay="200">
+                        <img src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Volunteers">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-expand"></i>
+                            <span>Volunteer Team</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Request Resource -->
+        <section class="request-resource section-padding">
+            <div class="container">
+                <div class="request-card glass-card" data-aos="fade-up">
+                    <div class="row align-items-center">
+                        <div class="col-lg-6">
+                            <h3>Need Specific Resources?</h3>
+                            <p>Can't find what you're looking for? Let us know and we'll help you find or create the resources you need.</p>
+                        </div>
+                        <div class="col-lg-6">
+                            <form class="request-form">
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <input type="text" class="form-control" placeholder="Your Name">
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <input type="email" class="form-control" placeholder="Email">
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <select class="form-select">
+                                        <option value="">Topic Area</option>
+                                        <option value="financial">Financial Literacy</option>
+                                        <option value="entrepreneurship">Entrepreneurship</option>
+                                        <option value="career">Career Guidance</option>
+                                        <option value="digital">Digital Skills</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <textarea class="form-control" rows="3" placeholder="Describe the resource you need..."></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary-custom w-100">Submit Request <i class="fas fa-paper-plane"></i></button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="footer-brand">
+                            <a href="index.html" class="footer-logo"><i class="fas fa-hands-helping"></i><span>Chirag</span></a>
+                            <p class="footer-description">Empowering communities through education, financial literacy, and entrepreneurship development since 2015.</p>
+                            <div class="footer-social">
+                                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-6">
+                        <div class="footer-links">
+                            <h5>Quick Links</h5>
+                            <ul>
+                                <li><a href="about.html">About Us</a></li>
+                                <li><a href="programs.html">Programs</a></li>
+                                <li><a href="success-stories.html">Success Stories</a></li>
+                                <li><a href="events.html">Events</a></li>
+                                <li><a href="blog.html">Blog</a></li>
+                                <li><a href="contact.html">Contact</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-6">
+                        <div class="footer-links">
+                            <h5>Programs</h5>
+                            <ul>
+                                <li><a href="financial-literacy.html">Financial Literacy</a></li>
+                                <li><a href="entrepreneurship.html">Entrepreneurship</a></li>
+                                <li><a href="programs.html">Career Guidance</a></li>
+                                <li><a href="programs.html">Skill Training</a></li>
+                                <li><a href="programs.html">Women Empowerment</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="footer-contact">
+                            <h5>Contact Info</h5>
+                            <div class="contact-item"><i class="fas fa-map-marker-alt"></i><span>123, Community Centre, Sector 15,<br>New Delhi - 110001, India</span></div>
+                            <div class="contact-item"><i class="fas fa-phone"></i><span>+91 1800-XXX-XXXX</span></div>
+                            <div class="contact-item"><i class="fas fa-envelope"></i><span>info@chiragfoundation.org</span></div>
+                            <div class="contact-item"><i class="fas fa-clock"></i><span>Mon - Sat: 9:00 AM - 6:00 PM</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-certifications">
+            <div class="container">
+                <div class="certifications-wrapper">
+                    <div class="certification-item"><i class="fas fa-certificate"></i><span>80G Certified</span></div>
+                    <div class="certification-item"><i class="fas fa-shield-alt"></i><span>FCRA Registered</span></div>
+                    <div class="certification-item"><i class="fas fa-file-alt"></i><span>12A Certified</span></div>
+                    <div class="certification-item"><i class="fas fa-award"></i><span>NGO Darpan Listed</span></div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-6"><p>&copy; 2025 Chirag Foundation & Educational Trust. All rights reserved.</p></div>
+                    <div class="col-md-6 text-md-end">
+                        <div class="footer-bottom-links">
+                            <a href="#">Privacy Policy</a>
+                            <a href="#">Terms of Service</a>
+                            <a href="#">Sitemap</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="./src/assets/js/script.js"></script>
+</body>
+</html>
